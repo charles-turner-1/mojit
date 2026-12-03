@@ -1,10 +1,10 @@
 # mojit
 
 > [!WARNING]
-> **Experimental, LLM-assisted project.** Most of the spec and code here is written with heavy help from an AI
-> coding assistant. I review and steer it closely, but at this pace mistakes slip through, so treat any claim
-> about what works (especially performance) as unverified until there are tests and benchmarks to back it up.
-> This warning stays until I trust the codebase.
+> Heads up: this is an experiment, and I'm building it with a lot of help from an AI coding assistant. I'm steering
+> it closely and reading what comes out, but when you move this fast stuff gets missed. So take any claims about
+> what works (and especially how fast it is) with a pinch of salt until there are tests and benchmarks to back
+> them up. I'll take this warning down once I actually trust the code.
 
 **Mojit:** a restricted Python numerical JIT that generates specialised Mojo kernels, separating the logical
 computation from its physical schedule (dtype, SIMD, threading, memory layout, chunk size).
