@@ -1,11 +1,10 @@
 # mojit
 
 > [!WARNING]
-> This is a **work in progress**, and is being built with aggressive Claude Opus 5.5 usage. Claims about functionality
-> may be overstated.
-> Proceed with caution when using (whilst this warning is still up. I'll get rid of it once I'm confident in the codebase).
-> P.S - This is not completely unread AI nonsense. I'm driving the AI pretty closely - but be warned that when you go this fast, things
-> get missed and/or overlooked.
+> **Experimental, LLM-assisted project.** Most of the spec and code here is written with heavy help from an AI
+> coding assistant. I review and steer it closely, but at this pace mistakes slip through, so treat any claim
+> about what works (especially performance) as unverified until there are tests and benchmarks to back it up.
+> This warning stays until I trust the codebase.
 
 **Mojit:** a restricted Python numerical JIT that generates specialised Mojo kernels, separating the logical
 computation from its physical schedule (dtype, SIMD, threading, memory layout, chunk size).
